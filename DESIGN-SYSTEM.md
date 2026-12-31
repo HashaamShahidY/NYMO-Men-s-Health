@@ -70,7 +70,7 @@ All motion stops under `prefers-reduced-motion` (globe draws one still frame, ti
 | Stats band | Huge number with gradient, cards on dark | not used (no claims) |
 | Pricing builder | Step 1 service type, step 2 team size, step 3 add-ons, live summary card on dark | `/pricing/` quote builder |
 | FAQ | Rows with hairline dividers, + / × toggle, first open | `.faq` |
-| Demo form | White card, 4 fields (name, business, phone, email), full-width button, privacy line with lock | `.form-card` |
+| Demo form | White card, 4 fields (name, business, phone, email), "I am not a robot" box, full-width button, privacy line with lock | `.form-card` |
 | Final CTA | Dark band, H2 left, buttons right | `.cta-band` |
 | Footer | Dark, logo + strapline, link columns, NYMO family chips, assurance chips, legal links | `.ftr` |
 | Motion | Scroll reveal (fade + 24px rise), staggered children, hero rise-in, everything visible after 3.5s if JS fails | `.reveal` |
@@ -117,5 +117,6 @@ in one place for every site.
 - Screens use made-up patients, say so, and never name a medicine.
 - Photographs show ordinary men and clinicians talking. No gyms, bodies, syringes, pills or flexed muscles.
 - Results always need a clinician. The AI drafts; it never diagnoses or decides treatment.
-- The demo form says it is for healthcare businesses only.
+- The demo form has no highlighted note (NYMO, 31 December 2026). That NYMO does not arrange treatment,
+  prescriptions or blood tests is in the questions below the form, the thank-you page and the legal pages.
 - "Works with" shows each company’s own logo.
